@@ -1,0 +1,141 @@
+/* GENERAL */
+body {
+    margin: 0;
+    background: #f0f0f0;
+    font-family: "Roboto", sans-serif;
+    color: #333;
+}
+
+.centrado {
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #7b1e3a;
+    padding: 25px;
+    color: white;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    padding: 60px;
+    text-align: center;
+    background: #333;
+    color: white;
+}
+
+/* PRODUCTOS */
+.grid-productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    width: 230px;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    border: 2px solid #7b1e3a;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+/* BOTÓN AGREGAR */
+.card button {
+    margin-top: 10px;
+    background: #7b1e3a;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RESEÑAS */
+.grid-reseñas {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    padding: 20px;
+    gap: 20px;
+}
+
+.card-reseña {
+    background: #7b1e3a;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* CONTACTO */
+.form-contacto {
+    background: white;
+    width: 320px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #7b1e3a;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* CARRITO */
+#carrito {
+    text-align: center;
+    padding: 20px;
+}
+
+#lista-carrito {
+    list-style: none;
+    padding: 0;
+}
+
+.btn-finalizar {
+    background: #7b1e3a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
